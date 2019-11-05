@@ -14,7 +14,7 @@ Class ibisAPI provides functionality that allows programmers to write plugins to
 *         SceneObject * secondaryObject - there may be a secondary object read in as in the case of some *.tag files. 
 *         SceneObject * parent - the loaded object will be attached to parent or to the World object if parent is null.
 
-1. Function **OpenFiles( OpenFileParams * params, bool addToScene = true )**
+1. Function **OpenFiles( OpenFileParams * params, bool addToScene = true )** 
 
 1.     
 
